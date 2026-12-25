@@ -38,3 +38,37 @@ python weather_aqi.py
 - Open-Meteo Weather Forecast API
 - Open-Meteo Air Quality API
 
+## How to Run the Project
+
+### Requirements
+- Python 3.10 or later
+- VS Code or any Python IDE
+- Internet connection
+
+### Steps
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/Sumitssh/Weather-App-using-API-.git
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd Weather-App-using-API-
+```
+
+**3. Install the required library**
+
+```bash
+python -m pip install requests
+```
+
+**4. Run the application**
+
+```bash
+python weather_aqi.py
+```
+
+**Note:** This is a desktop application built using Tkinter. Run it on a computer with a graphical desktop environment. It cannot be launched directly from the GitHub website.
