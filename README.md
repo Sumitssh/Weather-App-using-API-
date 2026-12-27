@@ -98,4 +98,13 @@ python -m pip install requests
 python weather_aqi.py
 ```
 
-**Note:** This is a desktop application built using Tkinter. Run it on a computer with a graphical desktop environment. It cannot be launched directly from the GitHub website.
+### Running in GitHub Codespaces
+
+Since this app uses Tkinter (a desktop GUI), it includes a `.devcontainer/devcontainer.json` setup with a virtual desktop so you can run it directly in GitHub:
+
+1. Click **Code** → **Codespaces** → **Create codespace on main**.
+2. Go to the **Ports** tab at the bottom, hover over port **6080**, and click the **globe icon** to open the virtual desktop in a new tab.
+3. Click **Connect** and enter the password `vscode`.
+4. Switch back to the Codespace **Terminal** and run:
+   ```bash
+   python weather_aqi.py
