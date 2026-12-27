@@ -40,11 +40,38 @@ python weather_aqi.py
 
 ## How to Run the Project
 
-### Requirements
-- Python 3.10 or later
-- VS Code or any Python IDE
-- Internet connection
+## Requirements
 
+### Software Requirements
+
+- **Operating System:** Windows 10/11, Linux, or macOS
+- **Python:** Python 3.10 or later
+- **IDE:** Visual Studio Code or any Python IDE
+- **Internet Connection:** Required to access Open-Meteo APIs
+- **Git:** Required to clone the repository
+
+## Python Libraries and Modules
+
+| Library / Module | Version | Purpose |
+|---|---|---|
+| Python | 3.14.5 (development version) | Programming language |
+| Tkinter | 8.6 (Tcl/Tk) | GUI development |
+| Requests | 2.34.2 | Sending API requests |
+| CSV | Built-in | Storing weather search history |
+| JSON | Built-in | Handling API responses |
+
+**Development Environment:**
+- Operating System: Windows 11
+- IDE: Visual Studio Code
+
+**Note:** The versions mentioned above represent the development environment. Python 3.10 or later is the stated project requirement.
+### APIs Used
+
+- Open-Meteo Geocoding API
+- Open-Meteo Weather Forecast API
+- Open-Meteo Air Quality API
+
+**Note:** An internet connection is required to retrieve real-time weather and air quality information.
 ### Steps
 
 **1. Clone the repository**
